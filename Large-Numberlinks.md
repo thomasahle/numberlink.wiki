@@ -1,0 +1,1 @@
+![40x20, Puzzle 0](https://raw.githubusercontent.com/thomasahle/numberlink/master/images/40x20_0.png)
